@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="miniframework">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../tr-library_java/libraries/miniframework.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
